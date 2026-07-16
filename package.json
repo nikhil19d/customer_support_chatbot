@@ -11,8 +11,6 @@
   "dependencies": {
     "@langchain/cohere": "^1.0.3",
     "@langchain/community": "^1.1.18",
-    "@langchain/ollama": "^1.2.4",
-    "@langchain/openai": "^1.2.9",
     "@langchain/textsplitters": "^1.0.1",
     "@pinecone-database/pinecone": "^3.0.0",
     "cheerio": "^1.0.0-rc.12",
